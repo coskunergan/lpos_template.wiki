@@ -9,3 +9,14 @@ static void _ram##key(void); \
 __attribute__((used, section("__TEXT," "__"#key ".func"))) \
 static const struct RAM_Function __F##key = (struct RAM_Function){(char *)(&#key), (void *)(&_ram##key)}; \
 static void _ram##key \
+
+
+//		void *(*fptr)();
+//
+//		fptr=lib_func;	
+//	
+//		fptr();
+//	
+//		(*((uint32_t **)(&fptr)))++;	 			
+//	
+//		fptr();
